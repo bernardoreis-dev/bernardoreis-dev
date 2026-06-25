@@ -1,16 +1,36 @@
-## Hi there 👋
+# Hello, I'm Bernardo Reis 👋
 
-<!--
-**bernardoreis-dev/bernardoreis-dev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## About Me
 
-Here are some ideas to get you started:
+I'm a Python developer focused on automation, productivity tools and AI applications.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Currently improving my skills while building practical projects that solve real-world problems.
+
+## Technologies
+
+- Python
+- Git & GitHub
+- Automation
+- APIs
+- Data Processing
+- Artificial Intelligence
+
+## Current Projects
+
+📂 File Organizer
+
+📊 Spreadsheet Automation
+
+📄 PDF Generator
+
+🤖 AI Utilities
+
+## Goals for 2026
+
+- Build a strong portfolio
+- Help businesses automate repetitive tasks
+- Grow as a software developer
+
+## Contact
+
+📧 bernardodacostareis@email.com
