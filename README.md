@@ -33,7 +33,7 @@ Currently improving my skills while building practical projects that solve real-
 
 ## Contact
 
-📧 bernardodacostareis@email.com
+📧 bernardodacostareis@gmail.com
 
 
 ## Suporte Técnico, Dados e QA Júnior
