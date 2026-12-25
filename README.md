@@ -45,8 +45,8 @@ Sou Bernardo da Costa Reis, Técnico em Informática formado pela Firjan SENAI, 
 - [Portfólio de TI](https://github.com/bernardoreis-dev/portfolio-ti-bernardo) — dashboard de suporte com SQL e Excel e testes de API com Postman.
   - [Dashboard de suporte (SQL e Excel)](https://github.com/bernardoreis-dev/portfolio-ti-bernardo/tree/main/dashboard-suporte-sql-excel)
   - [QA de API com Postman](https://github.com/bernardoreis-dev/portfolio-ti-bernardo/tree/main/qa-api-postman)
-- [StudyFlow AI](https://github.com/bernardoreis-dev/studyflow-ai) — sistema pessoal de gerenciamento de estudos com FastAPI, React e TypeScript, em desenvolvimento.
-- [File Organizer](https://github.com/bernardoreis-dev/file-organizer) — ferramenta em Python que organiza arquivos em pastas por tipo.
+
+
 
 ### Contato profissional
 
